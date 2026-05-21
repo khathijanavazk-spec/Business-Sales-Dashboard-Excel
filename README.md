@@ -1,6 +1,7 @@
 #Business Sales, Profit & Customer Insights Dashboard
 
 ##Overview
+
      Interactive Excel dashboard developed to analyze sales performance, profit trends and customer insights.
      
 ##Features
